@@ -9,7 +9,7 @@ class SubtitleTextWidget extends StatelessWidget {
     this.fontWeight = FontWeight.normal,
     this.color,
     this.textDecoration = TextDecoration.none
-  });
+  }); 
 
   final String label;
   final double fontSize;
